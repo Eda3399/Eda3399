@@ -29,6 +29,11 @@ Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어�
 
 상품과 매장 재고를 확인할 수 있는 iOS 앱이에요. SwiftUI로 홈과 상품 조회 화면을 구현하고, 상품 목록 조회와 좋아요 API를 연동했습니다.
 
+#### [반하나](https://github.com/SOPT-all/39-SOPKATHON-iOS-iOS1)
+
+같은 반 친구들과 팀을 이뤄 다른 반과 겨루는 온라인 운동회 앱이에요. SwiftUI로 랭킹과 스플래시 화면을 구현했습니다.
+
+
 ## GitHub 활동
 
 <a href="https://github.com/Eda3399#contribution-activity">
