@@ -1,0 +1,35 @@
+# 안녕하세요, 김보영입니다 👋
+
+Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어요.
+
+![Java](https://img.shields.io/badge/Java-F4E8DC?style=flat-square&logo=openjdk&logoColor=6E3F26)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-E5EEDC?style=flat-square&logo=springboot&logoColor=355E39)
+![Redis](https://img.shields.io/badge/Redis-F3E2E4?style=flat-square&logo=redis&logoColor=922D42)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-E7E8F5?style=flat-square&logo=swift&logoColor=453F83)
+
+## 대표 프로젝트
+
+### 백엔드
+
+#### [책장사이](https://github.com/bookshelves-btween/bookshelves-btween-Backend)
+
+한 권의 책을 중심으로 감상을 나누는 익명 독서모임 서비스예요. 외부 도서 조회에 Redis 캐시를 적용하고, 도서 카테고리 통계를 DB에서 집계하도록 개선했습니다.
+
+#### [StudyFit](https://github.com/26-DBP-StudyFit/backend)
+
+학습 성향 설문을 바탕으로 스터디 팀을 추천하는 서비스예요. 팀 구성의 균형을 분석하는 로직을 구현하고, 후보 팀의 적합도와 추천 근거를 확인할 수 있도록 연결했습니다.
+
+### iOS
+
+#### [다이소몰](https://github.com/SOPT-all/39-COLLABORATION-iOS-DAISOMALL)
+
+상품과 매장 재고를 확인할 수 있는 iOS 앱이에요. SwiftUI로 홈과 상품 조회 화면을 구현하고, 상품 목록 조회와 좋아요 API를 연동했습니다.
+
+## GitHub 활동
+
+<a href="https://github.com/Eda3399#contribution-activity">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:A593ED/Eda3399">
+    <img src="https://ghchart.xqsit94.in/light:6856A8/Eda3399" alt="김보영의 최근 1년 GitHub 기여도 그래프">
+  </picture>
+</a>
