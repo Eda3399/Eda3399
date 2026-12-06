@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&amp;height=150&amp;color=0:153A70,52:1771A2,100:08736C&amp;text=Eda3399&amp;fontSize=47&amp;fontColor=FFFFFF&amp;fontAlignY=44&amp;desc=Backend%20%2B%20iOS&amp;descSize=18&amp;descAlignY=70" alt="Eda3399 · Backend &amp; iOS" width="832">
+  <img src="https://capsule-render.vercel.app/api?type=soft&amp;height=150&amp;color=0:153A70,52:1771A2,100:08736C&amp;text=Eda3399&amp;fontSize=47&amp;fontColor=FFFFFF&amp;fontAlignY=44&amp;desc=Backend%20%2B%20iOS&amp;descSize=18&amp;descAlignY=70" alt="BoYoung Kim · Backend &amp; iOS" width="832">
 </p>
 
 안녕하세요, 개발자 **김보영**입니다. Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어요.
