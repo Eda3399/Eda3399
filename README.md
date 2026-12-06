@@ -17,7 +17,7 @@ I enjoy working on
 
 ### Backend
 
-![Java](https://img.shields.io/badge/Java-815033?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-396235?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-235778?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-A53642?style=flat-square&logo=redis&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-396235?style=flat-square&logo=spring&logoColor=white) ![JDBC](https://img.shields.io/badge/JDBC-815033?style=flat-square&logo=openjdk&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-A62A32?style=flat-square) ![Flyway](https://img.shields.io/badge/Flyway-A53642?style=flat-square&logo=flyway&logoColor=white)
+![Java](https://img.shields.io/badge/Java-815033?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-396235?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-235778?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-A53642?style=flat-square&logo=redis&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-396235?style=flat-square&logo=spring&logoColor=white) ![JDBC](https://img.shields.io/badge/JDBC-815033?style=flat-square&logo=openjdk&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-A62A32?style=flat-square)
 
 ### Infrastructure & CI/CD
 
