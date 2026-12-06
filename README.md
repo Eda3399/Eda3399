@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/cursor-banner.png" alt="파란 화면에 흩어진 마우스 커서로 만든 사람 실루엣" width="832">
+</p>
+
 # 안녕하세요, 김보영입니다 👋
 
 Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어요.
