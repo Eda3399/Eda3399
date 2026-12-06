@@ -59,6 +59,6 @@ Terraform으로 EC2와 비공개 RDS(MySQL)를 구성하고, Docker Compose와 N
 
 <p align="center">
   <a href="https://www.gitanimals.org/">
-    <img src="https://render.gitanimals.org/farms/Eda3399" alt="Eda3399의 GitHub 기여 기록과 연동되는 GitAnimals 농장" width="640">
+    <img src="https://render.gitanimals.org/farms/Eda3399" alt="Eda3399의 GitHub 기여 기록과 연동되는 GitAnimals 농장" width="427">
   </a>
 </p>
