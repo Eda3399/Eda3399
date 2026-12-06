@@ -42,17 +42,12 @@
 <p align="center">
   <a href="https://github.com/Eda3399#contribution-activity">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Eda3399&amp;theme=tokyonight&amp;hide_border=true">
-      <img src="https://streak-stats.demolab.com/?user=Eda3399&amp;theme=graywhite&amp;hide_border=true&amp;ring=168CCD&amp;fire=168CCD&amp;currStreakLabel=15699E" width="495" alt="김보영의 전체 GitHub 기여도와 연속 기여 기록">
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:6BBBF5/Eda3399">
+      <img src="https://ghchart.xqsit94.in/light:176DAD/Eda3399" alt="김보영의 최근 1년 GitHub 기여도 그래프">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Eda3399#contribution-activity">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:6BBBF5/Eda3399">
-      <img src="https://ghchart.xqsit94.in/light:176DAD/Eda3399" alt="김보영의 최근 1년 GitHub 기여도 그래프">
-    </picture>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=56&amp;section=footer&amp;color=0:176DAD,100:6BBBF5" alt="" width="832">
 </p>
