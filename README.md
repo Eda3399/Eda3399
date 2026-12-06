@@ -6,6 +6,7 @@
 
 ## 활동
 
+- **UMC 10th - Spring** - 책장사이라는 iOS 앱 개발에 참여했어요.
 - **39기 PLAY SOPT · iOS** — 다이소몰 협업 프로젝트와 반하나 솝커톤에 참여했어요.
 
 ## 🛠️ 기술 스택
@@ -57,12 +58,3 @@ Terraform으로 EC2와 비공개 RDS(MySQL)를 구성하고, Docker Compose와 N
     <img src="https://render.gitanimals.org/farms/Eda3399" alt="Eda3399의 GitHub 기여 기록과 연동되는 GitAnimals 농장" width="640">
   </a>
 </p>
-
-<details>
-<summary>커서 아트</summary>
-
-<p align="center">
-  <img src="./assets/cursor-banner.png" alt="파란 화면에 흩어진 마우스 커서로 만든 사람 실루엣" width="832">
-</p>
-
-</details>
