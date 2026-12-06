@@ -2,16 +2,20 @@
   <img src="./assets/cursor-banner.png" alt="파란 화면에 흩어진 마우스 커서로 만든 사람 실루엣" width="832">
 </p>
 
-# 안녕하세요, 개발자 김보영입니다 👋
+<h1 align="center">안녕하세요, 개발자 김보영입니다 👋</h1>
 
-Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어요.
+<p align="center">Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어요.</p>
 
-![Java](https://img.shields.io/badge/Java-F4E8DC?style=flat-square&logo=openjdk&logoColor=6E3F26)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-E5EEDC?style=flat-square&logo=springboot&logoColor=355E39)
-![Redis](https://img.shields.io/badge/Redis-F3E2E4?style=flat-square&logo=redis&logoColor=922D42)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-E7E8F5?style=flat-square&logo=swift&logoColor=453F83)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,redis,swift&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=java,spring,redis,swift&amp;theme=light" width="196" alt="Java, Spring Boot, Redis, SwiftUI">
+  </picture>
+</p>
 
-## 대표 프로젝트
+---
+
+## 📂 대표 프로젝트
 
 ### 백엔드
 
@@ -33,12 +37,22 @@ Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어�
 
 같은 반 친구들과 팀을 이뤄 다른 반과 겨루는 온라인 운동회 앱이에요. SwiftUI로 랭킹과 스플래시 화면을 구현했습니다.
 
+## 📊 GitHub 활동
 
-## GitHub 활동
+<p align="center">
+  <a href="https://github.com/Eda3399#contribution-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Eda3399&amp;theme=tokyonight&amp;hide_border=true">
+      <img src="https://streak-stats.demolab.com/?user=Eda3399&amp;theme=graywhite&amp;hide_border=true&amp;ring=168CCD&amp;fire=168CCD&amp;currStreakLabel=15699E" width="495" alt="김보영의 전체 GitHub 기여도와 연속 기여 기록">
+    </picture>
+  </a>
+</p>
 
-<a href="https://github.com/Eda3399#contribution-activity">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:A593ED/Eda3399">
-    <img src="https://ghchart.xqsit94.in/light:6856A8/Eda3399" alt="김보영의 최근 1년 GitHub 기여도 그래프">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://github.com/Eda3399#contribution-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:6BBBF5/Eda3399">
+      <img src="https://ghchart.xqsit94.in/light:176DAD/Eda3399" alt="김보영의 최근 1년 GitHub 기여도 그래프">
+    </picture>
+  </a>
+</p>
