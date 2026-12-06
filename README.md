@@ -1,8 +1,12 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&amp;height=150&amp;color=0:153A70,52:1771A2,100:08736C&amp;text=Eda3399&amp;fontSize=47&amp;fontColor=FFFFFF&amp;fontAlignY=44&amp;desc=Backend%20%2B%20iOS&amp;descSize=18&amp;descAlignY=70" alt="BoYoung Kim · Backend &amp; iOS" width="832">
-</p>
+# BoYoung Kim
 
-안녕하세요, 개발자 **김보영**입니다. Java와 Spring Boot로 백엔드를, SwiftUI로 iOS 화면을 만들고 있어요.
+**Backend & iOS Developer**
+
+I enjoy working on
+
+- Backend services built with Java and Spring Boot
+- Reliable deployments with AWS, Terraform, and CI/CD
+- iOS experiences built with SwiftUI
 
 ## 활동
 
@@ -17,7 +21,7 @@
 
 ### Infrastructure & CI/CD
 
-![Terraform](https://img.shields.io/badge/Terraform-6547B4?style=flat-square&logo=terraform&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-9A530D?style=flat-square&logo=amazonec2&logoColor=white) ![AWS RDS](https://img.shields.io/badge/AWS%20RDS-235778?style=flat-square&logo=amazonrds&logoColor=white) ![AWS Systems Manager](https://img.shields.io/badge/AWS%20Systems%20Manager-285A9A?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-185D84?style=flat-square&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-185D84?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-2E6446?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-285A9A?style=flat-square&logo=githubactions&logoColor=white) ![GHCR](https://img.shields.io/badge/GHCR-37445A?style=flat-square&logo=github&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-6547B4?style=flat-square&logo=terraform&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-9A530D?style=flat-square&logo=amazonec2&logoColor=white) ![AWS RDS](https://img.shields.io/badge/AWS%20RDS-235778?style=flat-square&logo=amazonrds&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-185D84?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-285A9A?style=flat-square&logo=githubactions&logoColor=white)
 
 ### iOS
 
