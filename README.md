@@ -55,7 +55,7 @@ Terraform으로 EC2와 비공개 RDS(MySQL)를 구성하고, Docker Compose와 N
 
 같은 반 친구들과 팀을 이뤄 다른 반과 겨루는 온라인 운동회 앱이에요. SwiftUI로 랭킹과 스플래시 화면을 구현했습니다.
 
-## 🐾 GitAnimals
+---
 
 <p align="center">
   <a href="https://www.gitanimals.org/">
